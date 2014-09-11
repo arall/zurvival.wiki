@@ -1,0 +1,6 @@
+* [Inicio](https://github.com/arall/zurvival/wiki)
+* [Inventario](https://github.com/arall/zurvival/wiki/Inventario)
+* [Gas]([Inventario](https://github.com/arall/zurvival/wiki/Gas))
+* [Zombies]([Inventario](https://github.com/arall/zurvival/wiki/Zombies))
+* [Puntuación]([Inventario](https://github.com/arall/zurvival/wiki/Puntuación))
+* [Recompensas]([Inventario](https://github.com/arall/zurvival/wiki/Recompensas))
