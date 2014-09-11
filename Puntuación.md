@@ -30,7 +30,9 @@ La mayoría de méritos se pueden definir in situ, ya que no se pueden prevenir.
 
 ### Defensa
 
-| Acción                           | Puntuación |
-|----------------------------------|:----------:|
-| Matar a un zombie                | 5          |
-| Sobrevivir al gas                | 15         |
+| Acción                              | Puntuación |
+|-------------------------------------|:----------:|
+| Matar a un zombie                   | 5          |
+| Zombie no eliminado                 | -10        |
+| Sobrevivir al gas                   | 15         |
+| Gas inhalado (por unidad de tiempo) | -5         |
