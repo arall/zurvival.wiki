@@ -1,0 +1,36 @@
+Las puntuaciones son completamente relativas. Todo dependerá de las facilidades del ambiente. 
+
+>No es lo mismo encender un fuego con mechero que sin ninguna ayuda, ni hacer una travesía una persona inexperta que una experta.
+
+Hay que tener en cuenta también el roleplay.
+Las tablas mostradas a continuación son orientativas.
+
+### Objetivos
+
+| Acción                           | Puntuación |
+|----------------------------------|:----------:|
+| Excursión fácil                  |            |
+| Excursión media                  |            |
+| Excursión difícil                |            |
+| Excursión extrema                |            |
+| Acertar prácticas de tiro        |            |
+
+### Méritos
+
+La mayoría de méritos se pueden definir in situ, ya que no se pueden prevenir.
+
+>Dejar comida a un compañero, curar una herida...
+
+| Acción                           | Puntuación | Descripción                                   |
+|----------------------------------|:----------:|-----------------------------------------------|
+| Encender un fuego                | 10         | Usando un rascador de magnesio                |
+| Montar una tienda de campaña     | 10         | De varias piezas (no Quechua 2s)              |
+| Acondicionar una base            | 15         | Allanar el suelo, crear WC, situar el fuego   |
+| Crear un refugio                 | 30         | Al intemperie, usando materiales del ambiente |
+
+### Defensa
+
+| Acción                           | Puntuación |
+|----------------------------------|:----------:|
+| Matar a un zombie                | 5          |
+| Sobrevivir al gas                | 15         |
