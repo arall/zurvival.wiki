@@ -1,0 +1,1 @@
+Los puntos obtenidos previamente, pueden gastarse para obtener ítemes.
