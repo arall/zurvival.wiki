@@ -9,8 +9,8 @@ El equipo deberá pasar la mayor parte del tiempo en una base delimitada, donde 
 
 ### Zombies
 Los zombies atacarán en oleadas programadas previamente y de manera aleatoria (App móvil). Estos estarán representados con dianas, colocadas por el terreno.
-(ver [Zombies](https://github.com/arall/zurvival/wiki/Zombies)).
+Ver [Zombies](https://github.com/arall/zurvival/wiki/Zombies).
 
 ### Gas
 Al igual que las oleadas de zombies, los brotes de gas estarán previamente programados y de manera aleatoria (App móvil). Los jugadores deberán colocarse su máscara de gas para protegerse.
-(ver [Gas](https://github.com/arall/zurvival/wiki/Gas)).
+Ver [Gas](https://github.com/arall/zurvival/wiki/Gas).
