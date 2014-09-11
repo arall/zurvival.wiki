@@ -1,4 +1,4 @@
-* [Inicio](https://github.com/arall/zurvival/wiki/Inicio)
+* [Inicio](https://github.com/arall/zurvival/wiki)
 * [Inventario](https://github.com/arall/zurvival/wiki/Inventario)
 * [Zombies](https://github.com/arall/zurvival/wiki/Zombies)
 * [Gas](https://github.com/arall/zurvival/wiki/Gas)
