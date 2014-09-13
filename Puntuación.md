@@ -1,4 +1,4 @@
-Todos los supervivientes empiezan con 0 puntos. Durante el evento, muchas de las acciones aportan puntos positivos y negativos, que más adelante se podrán intercambiar por bienes.
+Todos los supervivientes empiezan con **0 puntos**. Durante el evento, muchas de las acciones que se realizan aportan puntos positivos y negativos que, más adelante, se podrán intercambiar por bienes.
 Los puntos también indican quien lidera el grupo.
 Cualquier superviviente con menos de 0 puntos, se considera eliminado.
 
@@ -8,17 +8,17 @@ Las puntuaciones son completamente relativas. Todo dependerá de las facilidades
 >No es lo mismo encender un fuego con mechero que sin ninguna ayuda, ni hacer una travesía una persona inexperta que una experta.
 
 Hay que tener en cuenta también el roleplay.
-Las tablas mostradas a continuación son orientativas.
+**Las tablas mostradas a continuación son orientativas**.
 
 ### Objetivos
 
 | Acción                           | Puntuación |
 |----------------------------------|:----------:|
-| Excursión fácil                  |            |
-| Excursión media                  |            |
-| Excursión difícil                |            |
-| Excursión extrema                |            |
-| Acertar prácticas de tiro        |            |
+| Excursión fácil                  |  25        |
+| Excursión media                  |  35        |
+| Excursión difícil                |  60        |
+| Excursión extrema                |  75        |
+| Acertar prácticas de tiro        |  25        |
 
 ### Méritos
 
