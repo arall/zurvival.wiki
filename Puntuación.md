@@ -1,3 +1,8 @@
+Todos los supervivientes empiezan con 0 puntos. Durante el evento, muchas de las acciones aportan puntos positivos y negativos, que más adelante se podrán intercambiar por bienes.
+Los puntos también indican quien lidera el grupo.
+Cualquier superviviente con menos de 0 puntos, se considera eliminado.
+
+A continuación mostramos varias tablas con acciones y los puntos que aportan.
 Las puntuaciones son completamente relativas. Todo dependerá de las facilidades del ambiente. 
 
 >No es lo mismo encender un fuego con mechero que sin ninguna ayuda, ni hacer una travesía una persona inexperta que una experta.
