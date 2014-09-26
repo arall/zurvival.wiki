@@ -1,6 +1,6 @@
 ## Descripción
 
-Zurvival intenta ser un simulacro de apocalípsis zombie con distintas posibles ambientaciones. Los jugadores están expuestos uno o más días a oleadas de zombies y gas nocivo. Para ello, se deberá trabajar en equipo, sobrevivir y conseguir los máximos puntos posibles.
+Zurvival intenta ser un simulacro de apocalípsis zombie con distintas posibles ambientaciones. Los jugadores están expuestos, durante uno o más días, a oleadas de zombies y gas nocivo. Para ello, se deberá trabajar en equipo, sobrevivir y conseguir los máximos puntos posibles.
 
 ## Requisitos mínimos
 
