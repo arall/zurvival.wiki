@@ -1,4 +1,5 @@
 * [Inicio](https://github.com/arall/zurvival/wiki)
+* [Terreno](https://github.com/arall/zurvival/wiki/Terreno)
 * [Inventario](https://github.com/arall/zurvival/wiki/Inventario)
 * [Zombies](https://github.com/arall/zurvival/wiki/Zombies)
 * [Gas](https://github.com/arall/zurvival/wiki/Gas)
