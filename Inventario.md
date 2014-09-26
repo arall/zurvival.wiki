@@ -3,7 +3,7 @@ Deberán ser capaces de cargar con **TODO** lo que se lleven durante las próxim
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
-A parte de los ítemes que cada superviviente decida llevar, existen recompensas, que se podrán intercambiar por puntos.
+A parte de los ítemes que cada superviviente decida llevar, existen recompensas, que se podrán intercambiar por puntos. Es necesario planificar previamente con el grupo, que ítemes no van a estar permitidos para poder ser obtenidos a lo largo de la partida.
 
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
