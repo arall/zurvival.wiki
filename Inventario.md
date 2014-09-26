@@ -8,7 +8,7 @@ Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 * Cada jugador podrá consumir un máximo de 2.000 Kilo-calorías cada 24h.
 * No hay límite de bebida.
 * Todos los artículos deben tener una caducidad superior a 1 año.
-* No hay límite de comida que provengan de fuentes naturales (árboles, animales, ríos...) fuera del.
+* No hay límite de comida que provengan de fuentes naturales (árboles, animales, ríos...) fuera del almacén.
 
 ### Armas
 
