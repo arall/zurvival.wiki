@@ -18,3 +18,5 @@ Ver [Zombies](https://github.com/arall/zurvival/wiki/Zombies).
 Al igual que las oleadas de zombies, los brotes de gas estarán previamente programados y de manera aleatoria (App móvil). Los jugadores deberán colocarse su máscara de gas para protegerse.
 
 Ver [Gas](https://github.com/arall/zurvival/wiki/Gas).
+
+![](http://i.imgur.com/jYPA8gtl.jpg)
