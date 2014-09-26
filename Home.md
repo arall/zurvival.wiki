@@ -5,9 +5,9 @@ Zurvival intenta ser un simulacro de apocalípsis zombie con distintas posibles 
 ## Requisitos mínimos
 
 ### Terreno
-El equipo deberá pasar la mayor parte del tiempo en una base delimitada, donde se realizarán las oleadas de zombies y otras actividades. También necesitaremos un almacén donde dejar los suministros de todos los días, apartado del grupo y restringido a un horario específico.
+El equipo deberá pasar la mayor parte del tiempo en una base delimitada, donde se realizarán las oleadas de zombies y otras actividades. También es necesario un almacén donde dejar los suministros de todos los días, apartado del grupo y restringido a un horario específico.
 
-Ver [Inventario](https://github.com/arall/zurvival/wiki/Inventario).
+Ver [Almacén](https://github.com/arall/zurvival/wiki/Almacén).
 
 ### Zombies
 Los zombies atacarán en oleadas programadas previamente y de manera aleatoria (App móvil). Estos estarán representados con dianas, colocadas por el terreno.
