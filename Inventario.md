@@ -3,6 +3,9 @@ Deberán ser capaces de cargar con **TODO** lo que se lleven durante las próxim
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
+A parte de los ítems que cada superviviente decida llevar, existen recompensas, que se podrán intercambiar por puntos.
+Ver [Recompensas]/https://github.com/arall/zurvival/wiki/Recompensas).
+
 ### Comida / bebida
 
 * Cada jugador podrá consumir un máximo de 2.000 Kilo-calorías cada 24h.
