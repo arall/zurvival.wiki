@@ -2,12 +2,12 @@ Todos los supervivientes empiezan con **0 puntos**. Durante el evento, muchas de
 Los puntos también indican quien lidera el grupo.
 Cualquier superviviente con menos de 0 puntos, se considera eliminado.
 
-A continuación mostramos varias tablas con acciones y los puntos que aportan.
+A continuación, mostramos varias tablas con acciones y los puntos que aportan.
 Las puntuaciones son completamente relativas. Todo dependerá de las facilidades del ambiente. 
 
 >No es lo mismo encender un fuego con mechero que sin ninguna ayuda, ni hacer una travesía una persona inexperta que una experta.
 
-Hay que tener en cuenta también el roleplay.
+Hay que tener en cuenta también el role-play.
 **Las tablas mostradas a continuación son orientativas**.
 
 ### Objetivos
@@ -31,7 +31,7 @@ La mayoría de méritos se pueden definir in situ, ya que no se pueden prevenir.
 | Encender un fuego                | 10         | Usando un rascador de magnesio                |
 | Montar una tienda de campaña     | 10         | De varias piezas (no Quechua 2s)              |
 | Acondicionar una base            | 15         | Allanar el suelo, crear WC, situar el fuego   |
-| Crear un refugio                 | 30         | Al intemperie, usando materiales del ambiente |
+| Crear un refugio                 | 30         | A la intemperie, usando materiales del ambiente |
 
 ### Defensa
 
