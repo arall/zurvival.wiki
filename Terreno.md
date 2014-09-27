@@ -1,6 +1,6 @@
 ### Almacén
-Se definirá una base, llamada almacén, donde se guardarán todos los items a usar durante los días del evento. Esta base deberá estar protegida y cerrada, para que ninguno de los participantes pueda acceder sin consentimiento.
-Cada 24h, los supervivientes podrán abastecerse de todo aquello que necesiten las próximas 24h.
+Se definirá una base, llamada almacén, donde se guardarán todos los ítemes a usar durante los días del evento. Esta base deberá estar protegida y cerrada, para que ninguno de los participantes pueda acceder sin consentimiento.
+Cada 24h, los supervivientes podrán abastecerse de todo aquello que necesiten para las próximas 24h.
 
 Ver [Inventario](https://github.com/arall/zurvival/wiki/Inventario).
 
