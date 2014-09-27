@@ -1,9 +1,9 @@
-Cada 24h, los supervivientes podrán abastecerse en el almacén, de todo aquello que necesiten las próximas 24h.
+Cada 24h, los supervivientes podrán abastecerse en el almacén de todo aquello que necesiten para las próximas 24h.
 Deberán ser capaces de cargar con **TODO** lo que se lleven durante las próximas 24h.
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
-A parte de los ítemes que cada superviviente decida llevar, existen recompensas, que se podrán intercambiar por puntos. Es necesario planificar previamente con el grupo, que ítemes no van a estar permitidos para poder ser obtenidos a lo largo de la partida.
+Aparte de los ítemes que cada superviviente decida llevar, existen recompensas, que se podrán intercambiar por puntos. Es necesario planificar previamente con el grupo qué ítemes no van a estar permitidos, para poder ser obtenidos como **recompensa**.
 
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
@@ -12,7 +12,7 @@ Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 * Cada jugador podrá consumir un máximo de 2.000 Kilo-calorías cada 24h.
 * No hay límite de bebida.
 * Todos los artículos deben tener una caducidad superior a 1 año.
-* No hay límite de comida que provengan de fuentes naturales (árboles, animales, ríos...) fuera del almacén.
+* No hay límite de comida que provenga de fuentes naturales (árboles, animales, ríos...) fuera del almacén.
 
 ### Armas
 
