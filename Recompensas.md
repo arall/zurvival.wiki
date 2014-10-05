@@ -18,6 +18,7 @@ De nuevo, esta lista es completamente orientativa. Cada grupo deberá realizar u
 | Baterías / Pilas               | 50     |
 | Linterna                       | 60     |
 | Saco de dormir                 | 70     |
+| Tienda de campaña              | 100     |
 | Mochila (10-20 litros)         | 50     |
 | Mochila (30-50 litros)         | 70     |
 | Cuchillo                       | 30     |
