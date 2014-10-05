@@ -22,4 +22,4 @@ Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
 ### Ítemes
 
-* No se podrán usar dispositivos electrónicos (exceptuando linternas).
+* No se podrán usar dispositivos electrónicos que requieran corriente o señales exteriores. Todo aquello que funcione con baterías / pilas y no dependa de una conexión con el exterior, es válido.
