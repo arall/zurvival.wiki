@@ -19,6 +19,7 @@ Hay que tener en cuenta también el role-play.
 | Excursión difícil                |  60        |
 | Excursión extrema                |  75        |
 | Acertar prácticas de tiro        |  25        |
+| Abrir una cerradura              |  20        |
 
 ### Méritos
 
@@ -32,7 +33,7 @@ La mayoría de méritos se pueden definir in situ, ya que no se pueden prevenir.
 | Montar una tienda de campaña     | 10         | De varias piezas (no Quechua 2s)              |
 | Acondicionar una base            | 15         | Allanar el suelo, crear WC, situar el fuego   |
 | Crear un refugio                 | 30         | A la intemperie, usando materiales del ambiente |
-
+| Cazar                 | 50         | |
 ### Defensa
 
 | Acción                              | Puntuación |
