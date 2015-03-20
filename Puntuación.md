@@ -1,4 +1,4 @@
-Todos los supervivientes empiezan con **0 puntos**. Durante el evento, muchas de las acciones que se realizan aportan puntos positivos y negativos que, más adelante, se podrán intercambiar por bienes.
+Todos los supervivientes empiezan con **0 puntos**. Durante el evento, muchas de las acciones que se realizan aportan puntos positivos y negativos que, más adelante, se podrán intercambiar por bienes (**recompensas**).
 Los puntos también indican quien lidera el grupo.
 Cualquier superviviente con menos de 0 puntos, se considera eliminado.
 
