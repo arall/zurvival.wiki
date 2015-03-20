@@ -7,7 +7,7 @@ Zurvival intenta ser un simulacro de apocalipsis zombie con diferentes ambientes
 ### Terreno
 El equipo deberá pasar la mayor parte del tiempo en una **base** delimitada, donde se realizarán las **oleadas de zombies** y otras actividades. También es necesario un **almacén** donde dejar las **recompensas**, apartadas del grupo y restringidas a un horario específico.
 
-Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
+Ver [Puntuación](https://github.com/arall/zurvival/wiki/Puntuación).
 
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
