@@ -1,18 +1,39 @@
-Cada 24h, los supervivientes podrán abastecerse en el almacén de todo aquello que necesiten para las próximas 24h.
-Deberán ser capaces de cargar con **TODO** lo que se lleven durante las próximas 24h.
+Cada jugador decidirá qué ítemes llevará encima durante el evento. Los requisitos mínimos por jugado son:
+
+* Una máscara de gas.
+* Una arma.
+* Un teléfono Android (en modo avión) con la App móvil y las alarmas previamente configuradas.
+
+Cada 24h, los supervivientes podrán abastecerse en el **almacén** de todo aquello que necesiten, gastando puntos (en el caso de los ítemes) o calculando el límite diario (en el caso de los alimentos).
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
-Aparte de los ítemes que cada superviviente decida llevar, existen recompensas, que se podrán intercambiar por puntos. Es necesario planificar previamente con el grupo qué ítemes no van a estar permitidos, para poder ser obtenidos como **recompensa**.
+Si al abandonar base delimitada (excursiones, pruebas, etc) se abandona algún material, este se dará como perdido, y tendrá que ser obtenido el día siguiente como recompensa.
 
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
 ### Comida / bebida
 
-* Cada jugador podrá consumir un máximo de 2.000 Kilo-calorías cada 24h.
+Cada jugador calculará con cuantas de Kilo-calorías puede abastecerse diariamente.
+
+La fórmula es la siguiente:
+```
+Puntos obtenidos / Puntos obtenibles * límite kcal + (1D6 - 3)  * 100
+```
+Ejemplo:
+
+```
+Total de puntos obtenibles: 100 (previamente calculado)
+Puntos obtenidos: 70
+KCal máximas: 4000 (previamente calculado)
+Tirada del dado de 6 caras: 4
+Fórmula: 70 / 100 * 2000 + (4 - 3) * 100
+Resultado: 1400 + 100 = 1500 kcal
+```
+
 * No hay límite de bebida.
-* Todos los artículos deben tener una caducidad superior a 1 año.
-* No hay límite de comida que provenga de fuentes naturales (árboles, animales, ríos...) fuera del almacén.
+* Todos los alimentos deben tener una caducidad superior a 1 año.
+* No hay límite para alimentos que sean obtenidos de fuentes naturales (árboles, animales, ríos...) fuera del almacén.
 
 ### Armas
 
