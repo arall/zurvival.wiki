@@ -1,5 +1,9 @@
 Los puntos obtenidos previamente, pueden gastarse para obtener ítemes. Estos ítemes representan objetos encontrados a lo largo del apocalipsis.
 
+Estis ítemes sólo podrán salir del **almacén** cada 24h.
+
+[Ver Terreno](https://github.com/arall/zurvival/wiki/Terreno).
+
 De nuevo, esta lista es completamente orientativa. Cada grupo deberá realizar una lista de ítemes/puntos previamente.
 
 | Ítem                           | Puntos |
