@@ -2,12 +2,12 @@
 
 Zurvival intenta ser un simulacro de apocalipsis zombie con diferentes ambientes posibles. Los jugadores están expuestos, durante uno o más días, a **oleadas de zombies** y **gas nocivo**. Para ello, se deberá trabajar en equipo, sobrevivir y conseguir los máximos **puntos** posibles.
 
+Ver [Puntuación](https://github.com/arall/zurvival/wiki/Puntuación).
+
 ## Requisitos mínimos
 
 ### Terreno
 El equipo deberá pasar la mayor parte del tiempo en una **base** delimitada, donde se realizarán las **oleadas de zombies** y otras actividades. También es necesario un **almacén** donde dejar las **recompensas**, apartadas del grupo y restringidas a un horario específico.
-
-Ver [Puntuación](https://github.com/arall/zurvival/wiki/Puntuación).
 
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
