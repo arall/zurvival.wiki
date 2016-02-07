@@ -17,7 +17,7 @@ Los zombies atacarán en oleadas programadas previamente y de manera aleatoria (
 Ver [Zombies](https://github.com/arall/zurvival/wiki/Zombies).
 
 ### Gas
-Al igual que las oleadas de zombies, los brotes de gas estarán previamente programados y de manera aleatoria (App móvil). Los jugadores deberán colocarse su máscara de gas para protegerse cuando suenen las alarmas.
+Al igual que las oleadas de zombies, los brotes de gas estarán previamente programados y de manera aleatoria ([App móvil](https://github.com/arall/zurvival/wiki/App)). Los jugadores deberán colocarse su máscara de gas para protegerse cuando suenen las alarmas.
 
 Ver [Gas](https://github.com/arall/zurvival/wiki/Gas).
 
