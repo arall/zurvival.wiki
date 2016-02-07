@@ -4,6 +4,10 @@ Cuando se abandone la base para hacer otras actividades, se deberá llevar todo 
 
 >Recordamos que no es legal llevar armas en sitios públicos, y menos sin licencia/autorización.
 
+Ver [Zombies](https://github.com/arall/zurvival/wiki/Zombies).
+
+Ver [Gas](https://github.com/arall/zurvival/wiki/Gas).
+
 ### Almacén
 En la misma **base**, se definirá un espacio llamado **almacén**, donde se guardarán todas las recompensas a usar durante los días del evento. Este deberá estar protegido y cerrado, para que ninguno de los participantes pueda acceder sin consentimiento.
 Cada 24h, los supervivientes podrán abastecerse de todo aquello que necesiten para las próximas 24h.
