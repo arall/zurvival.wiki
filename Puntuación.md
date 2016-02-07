@@ -27,15 +27,16 @@ La mayoría de méritos se pueden definir in situ, ya que no se pueden prevenir.
 
 >Dejar comida a un compañero, reparar un ítem...
 
-| Acción                           | Puntuación | Descripción                                   |
-|----------------------------------|:----------:|-----------------------------------------------|
-| Preparar un fuego                | 10         |                                               |
-| Encender un fuego                | 30         | Sin herramientas                              |
-| Encender un fuego                | 10         | Usando un rascador de magnesio                |
-| Montar una tienda de campaña     | 10         | De varias piezas (no Quechua 2s)              |
-| Acondicionar una base            | 15         | Allanar el suelo, crear WC, situar el fuego   |
-| Crear un refugio                 | 40         | A la intemperie, usando materiales del ambiente |
-| Cazar                            | 50         |                                               |
+| Acción                           | Puntuación | Descripción                                      |
+|----------------------------------|:----------:|--------------------------------------------------|
+| Preparar un fuego                | 5          | Buscar madera seca, cortar ramas...              |
+| Encender un fuego                | 30         | Sin herramientas                                 |
+| Encender un fuego                | 10         | Usando un rascador de magnesio                   |
+| Montar una tienda de campaña     | 10         | De varias piezas (no Quechua 2s)                 |
+| Acondicionar una base            | 15         | Allanar el suelo, crear WC, situar el fuego      |
+| Obtener alimentos silvestres     | 30         | Frutas, setas (mucho cuidado)...                 |
+| Crear un refugio                 | 40         | A la intemperie, usando materiales del ambiente  |
+| Cazar                            | 50         |                                                  |
 
 ### Defensa
 
