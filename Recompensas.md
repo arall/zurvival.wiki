@@ -1,6 +1,6 @@
-Los puntos obtenidos previamente, pueden gastarse para obtener ítems. Estos ítems representan objetos encontrados a lo largo del apocalipsis.
+Los puntos totales obtenidos previamente, pueden gastarse para obtener ítems. Estos ítems representan objetos encontrados a lo largo del Apocalipsis.
 
-Estis ítems sólo podrán salir del **almacén** cada 24h.
+Estos ítems sólo podrán salir del **almacén** cada 24h.
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
