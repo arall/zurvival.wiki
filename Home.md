@@ -7,10 +7,9 @@ Ver [Puntuación](https://github.com/arall/zurvival/wiki/Puntuación).
 ## Requisitos mínimos
 
 ### Terreno
-El equipo deberá pasar la mayor parte del tiempo en una **base** delimitada, donde se realizarán las **oleadas de zombies** y otras actividades. También es necesario un **almacén** donde dejar las **recompensas**, apartadas del grupo y restringidas a un horario específico.
+El equipo deberá pasar la mayor parte del tiempo en una **base** delimitada, donde se realizarán las **oleadas de zombies** y otras actividades. También es necesario un **almacén** donde dejar el **abastecimiento** de los días que dure la partida y las **recompensas**, apartadas del grupo y restringidas a un horario específico.
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
-Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
 ### Zombies
 Los zombies atacarán en oleadas programadas previamente y de manera aleatoria (App móvil). Estos estarán representados con dianas, colocadas por el terreno.
