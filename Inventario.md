@@ -4,13 +4,14 @@ Cada jugador decidirá qué ítemes llevará encima durante el evento. Los requi
 * Una arma.
 * Un teléfono Android (a ser posible sin SIM) en modo avión y con la [App móvil](https://github.com/arall/zurvival/wiki/App) y las alarmas previamente configuradas.
 
+### Abastecimiento
+
 Cada 24h, los supervivientes podrán abastecerse en el **almacén** de todo aquello que necesiten, gastando puntos (en el caso de los ítemes) o calculando el límite diario (en el caso de los alimentos).
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
-
-Si al abandonar base delimitada (excursiones, pruebas, etc) se abandona algún material, este se dará como perdido, y tendrá que ser obtenido el día siguiente como recompensa.
-
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
+
+Si al abandonar base delimitada (excursiones, pruebas, etc) se abandona algún material al no ser llevado en la mochila, este se dará como perdido, y tendrá que ser obtenido el día siguiente como recompensa.
 
 ### Comida / bebida
 
