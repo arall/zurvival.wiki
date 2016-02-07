@@ -2,7 +2,7 @@ Cada jugador decidirá qué ítemes llevará encima durante el evento. Los requi
 
 * Una máscara de gas.
 * Una arma.
-* Un teléfono Android (a ser posible sin SIM) en modo avión y con la [App móvil](https://github.com/arall/zurvival/blob/master/app.apk) y las alarmas previamente configuradas.
+* Un teléfono Android (a ser posible sin SIM) en modo avión y con la [App móvil](https://github.com/arall/zurvival/wiki/App) y las alarmas previamente configuradas.
 
 Cada 24h, los supervivientes podrán abastecerse en el **almacén** de todo aquello que necesiten, gastando puntos (en el caso de los ítemes) o calculando el límite diario (en el caso de los alimentos).
 
