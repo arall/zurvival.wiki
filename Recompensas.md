@@ -1,10 +1,10 @@
-Los puntos obtenidos previamente, pueden gastarse para obtener ítemes. Estos ítemes representan objetos encontrados a lo largo del apocalipsis.
+Los puntos obtenidos previamente, pueden gastarse para obtener ítems. Estos ítems representan objetos encontrados a lo largo del apocalipsis.
 
-Estis ítemes sólo podrán salir del **almacén** cada 24h.
+Estis ítems sólo podrán salir del **almacén** cada 24h.
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
-De nuevo, esta lista es completamente orientativa. Cada grupo deberá realizar una lista de ítemes/puntos previamente.
+De nuevo, esta lista es completamente orientativa. Cada grupo deberá realizar una lista de ítems/puntos previamente.
 
 | Ítem                           | Puntos |
 |--------------------------------|:------:|
@@ -22,7 +22,7 @@ De nuevo, esta lista es completamente orientativa. Cada grupo deberá realizar u
 | Baterías / Pilas               | 50     |
 | Linterna                       | 60     |
 | Saco de dormir                 | 70     |
-| Tienda de campaña individual   | 100     |
+| Tienda de campaña individual   | 100    |
 | Mochila (10-20 litros)         | 50     |
 | Mochila (30-50 litros)         | 70     |
 | Cuchillo                       | 30     |
