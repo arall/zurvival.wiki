@@ -1,4 +1,4 @@
-Cada jugador decidirá qué ítems llevará encima durante el evento. Los requisitos mínimos por jugado son:
+Cada jugador decidirá qué ítems llevará encima durante el evento. Los **requisitos mínimos** por jugador son:
 
 * Una máscara de gas.
 * Una arma.
