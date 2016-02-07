@@ -16,7 +16,12 @@ Si al abandonar base delimitada (excursiones, pruebas, etc) se abandona algún m
 
 ### Comida / bebida
 
-Cada jugador calculará con cuantas de Kilo-calorías puede abastecerse diariamente.
+Cada jugador calculará con cuantas de Kilo-calorías puede abastecerse diariamente. Para ello, se tendrán en cuenta los siguientes valores:
+
+* Total de puntos obtenibles.
+* Puntos obtenidos el dia anterior.
+* KCal máximas.
+* Dado de 6 caras.
 
 La fórmula es la siguiente:
 ```
@@ -26,7 +31,7 @@ Ejemplo:
 
 ```
 Total de puntos obtenibles: 100 (previamente calculado)
-Puntos obtenidos: 70
+Puntos obtenidos el dia anterior: 70
 KCal máximas: 4000 (previamente calculado)
 Tirada del dado de 6 caras: 4
 Fórmula: 70 / 100 * 2000 + (4 - 3) * 100
