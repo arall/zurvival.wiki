@@ -23,7 +23,7 @@ Al igual que las oleadas de zombies, los brotes de gas estarán previamente prog
 Ver [Gas](https://github.com/arall/zurvival/wiki/Gas).
 
 ### Preparación
-Cada partida necesitará una preparación previa, donde se indicarán los límites del inventario y del abastecimiento.
+Cada partida necesitará una preparación previa, donde se definirán los límites del inventario y del abastecimiento.
 
 Ver [Preparación](https://github.com/arall/zurvival/wiki/Preparación).
 
