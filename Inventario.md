@@ -1,4 +1,4 @@
-Cada jugador decidirá qué ítemes llevará encima durante el evento. Los requisitos mínimos por jugado son:
+Cada jugador decidirá qué ítems llevará encima durante el evento. Los requisitos mínimos por jugado son:
 
 * Una máscara de gas.
 * Una arma.
@@ -6,7 +6,7 @@ Cada jugador decidirá qué ítemes llevará encima durante el evento. Los requi
 
 ### Abastecimiento
 
-Cada 24h, los supervivientes podrán abastecerse en el **almacén** de todo aquello que necesiten, gastando puntos (en el caso de los ítemes) o calculando el límite diario (en el caso de los alimentos).
+Cada 24h, los supervivientes podrán abastecerse en el **almacén** de todo aquello que necesiten, gastando puntos (en el caso de los ítems) o calculando el límite diario (en el caso de los alimentos).
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
 
@@ -48,6 +48,6 @@ Resultado: 1400 + 100 = 1500 kcal
 
 >Recordamos que las armas no son juguetes, id con cuidado.
 
-### Ítemes
+### Ítems
 
 * No se podrán usar dispositivos electrónicos que requieran corriente o señales exteriores. Todo aquello que funcione con baterías / pilas y no dependa de una conexión con el exterior, es válido.
