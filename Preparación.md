@@ -29,5 +29,12 @@ Ver [Puntuación / Objetivos](https://github.com/arall/zurvival/wiki/Puntuaci%C3
 
 >Objetivos básicos: Excursiones y prácticas de tiro diarias.
 
+### Recompensas
+Las recompensas disponibles es una motivación para obtener un extra de puntos. Para ello, limitar los ítems iniciales (comentado anteriormente) condicionará el valor de las recompensas.
+
+Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
+
+>Ejemplos: Bebidas frías, cigarrillos... 
+
 ### Normas especiales / Variaciones
 Las normas descritas aquí están en constante cambio. Añadir nuevas o modificar las existentes forma parte del juego.
