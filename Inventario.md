@@ -9,6 +9,7 @@ Cada jugador decidirá qué ítemes llevará encima durante el evento. Los requi
 Cada 24h, los supervivientes podrán abastecerse en el **almacén** de todo aquello que necesiten, gastando puntos (en el caso de los ítemes) o calculando el límite diario (en el caso de los alimentos).
 
 Ver [Terreno](https://github.com/arall/zurvival/wiki/Terreno).
+
 Ver [Recompensas](https://github.com/arall/zurvival/wiki/Recompensas).
 
 Si al abandonar base delimitada (excursiones, pruebas, etc) se abandona algún material al no ser llevado en la mochila, este se dará como perdido, y tendrá que ser obtenido el día siguiente como recompensa.
